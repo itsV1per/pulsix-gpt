@@ -1,0 +1,19 @@
+<resources>
+    <style name="Theme.Pulsix" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#B78AFF</item>
+        <item name="android:statusBarColor">#07070B</item>
+        <item name="android:navigationBarColor">#07070B</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#07070B</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="Theme.Pulsix.Dialog" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#B78AFF</item>
+        <item name="android:statusBarColor">#111019</item>
+        <item name="android:navigationBarColor">#111019</item>
+        <item name="android:windowBackground">#111019</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
